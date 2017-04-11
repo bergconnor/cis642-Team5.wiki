@@ -1,0 +1,1 @@
+Here will be the documentation that will detail how to setup your device to begin contributing to this open source project.
